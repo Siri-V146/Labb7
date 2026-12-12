@@ -11,20 +11,20 @@ pipeline{
       stage('Build'){
         steps{
           echo 'Checking Python application'
-          bat 'py -m py_compile app.py'
+          bat 'C:\\Users\\Ganesha\\AppData\\Local\\Programs\\Python\\Python314\\python.exe'
         }
       }
       
       stage('Test'){
         steps{
           echo 'Executing automated tests'
-          bat 'py -m unittest app'
+          bat 'C:\\Users\\Ganesha\\AppData\\Local\\Programs\\Python\\Python314\\python.exe
         }
       }
       
       stage('Run Application'){
         steps{
-          bat 'py app.py'
+          bat 'C:\\Users\\Ganesha\\AppData\\Local\\Programs\\Python\\Python314\\python.exe'
         }
       }
     }
